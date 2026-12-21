@@ -1,3 +1,4 @@
 updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tracks,degraded_integrity_pct,altitude_divergence_flagged,stealth_high_nic_divergence_flagged
 2026-12-20T07:30:41+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,1.0,60,8.3,false,false
 2026-12-20T08:43:14+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,1.33,13,23.1,false,false
+2026-12-21T00:50:03+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,QUIET,1.33,39,10.3,false,false
