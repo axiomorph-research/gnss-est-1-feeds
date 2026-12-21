@@ -27,3 +27,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-21T07:12:58+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,0.67,23,13.0,false,false
 2026-12-21T07:12:58+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,0.67,34,26.5,true,true
 2026-12-21T07:28:18+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,0.67,44,20.4,true,true
+2026-12-21T07:43:37+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,QUIET,0.67,36,52.8,false,false
