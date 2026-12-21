@@ -1,14 +1,14 @@
 {
   "feed": "gnss-est-1-feeds",
   "experimental_research_only": true,
-  "updated_utc": "2026-12-21T06:27:02+00:00",
+  "updated_utc": "2026-12-21T06:42:20+00:00",
   "disclaimer": "Experimental scientific & aviation-integrity monitoring feed using aggregate anonymized ADS-B v2 corridor statistics paired with NOAA space-weather telemetry. Contains ZERO individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA navigation advisories, or ATC guidance.",
   "space_weather_context": {
     "regime": "QUIET",
     "ionospheric_gnss_risk": "LOW",
     "kp_index": 0.33,
     "xray_class": "A/B",
-    "dst_nt": -2.0
+    "dst_nt": -3.0
   },
   "monitored_corridors_count": 10,
   "active_alert_count": 0,
@@ -21,8 +21,8 @@
       "center_lon": 20.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 53,
-      "degraded_integrity_pct": 0.0,
+      "airborne_v2_tracks": 55,
+      "degraded_integrity_pct": 1.8,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -33,9 +33,9 @@
       "center_lat": 60.5,
       "center_lon": 25.5,
       "radius_nm": 250,
-      "operational_status": "ELEVATED_WATCH",
-      "airborne_v2_tracks": 28,
-      "degraded_integrity_pct": 7.1,
+      "operational_status": "NOMINAL",
+      "airborne_v2_tracks": 20,
+      "degraded_integrity_pct": 5.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -47,8 +47,8 @@
       "center_lon": 28.6,
       "radius_nm": 250,
       "operational_status": "ELEVATED_WATCH",
-      "airborne_v2_tracks": 100,
-      "degraded_integrity_pct": 4.0,
+      "airborne_v2_tracks": 73,
+      "degraded_integrity_pct": 4.1,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -60,7 +60,7 @@
       "center_lon": 34.0,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 47,
+      "airborne_v2_tracks": 50,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -72,9 +72,9 @@
       "center_lat": 26.2,
       "center_lon": 54.5,
       "radius_nm": 250,
-      "operational_status": "ELEVATED_WATCH",
-      "airborne_v2_tracks": 89,
-      "degraded_integrity_pct": 3.4,
+      "operational_status": "NOMINAL",
+      "airborne_v2_tracks": 88,
+      "degraded_integrity_pct": 2.3,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -86,7 +86,7 @@
       "center_lon": 119.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 43,
+      "airborne_v2_tracks": 55,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -98,8 +98,8 @@
       "center_lat": 64.0,
       "center_lon": -21.0,
       "radius_nm": 250,
-      "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 10,
+      "operational_status": "LOW_TRAFFIC",
+      "airborne_v2_tracks": 7,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -125,8 +125,8 @@
       "center_lon": 9.0,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 253,
-      "degraded_integrity_pct": 0.8,
+      "airborne_v2_tracks": 285,
+      "degraded_integrity_pct": 0.4,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -138,7 +138,7 @@
       "center_lon": -86.5,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 47,
+      "airborne_v2_tracks": 40,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
