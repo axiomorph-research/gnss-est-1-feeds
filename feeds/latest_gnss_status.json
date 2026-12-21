@@ -1,13 +1,13 @@
 {
   "feed": "gnss-est-1-feeds",
   "experimental_research_only": true,
-  "updated_utc": "2026-12-21T14:57:13+00:00",
+  "updated_utc": "2026-12-21T15:13:09+00:00",
   "disclaimer": "Experimental scientific & aviation-integrity monitoring feed using aggregate anonymized ADS-B v2 corridor statistics paired with NOAA space-weather telemetry. Contains ZERO individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA navigation advisories, or ATC guidance.",
   "space_weather_context": {
     "regime": "QUIET",
     "ionospheric_gnss_risk": "LOW",
     "kp_index": 1.33,
-    "xray_class": "UNKNOWN",
+    "xray_class": "A/B",
     "dst_nt": 3.0
   },
   "monitored_corridors_count": 10,
