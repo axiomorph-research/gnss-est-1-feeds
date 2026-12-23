@@ -2,8 +2,8 @@
 
 > **Experimental Scientific Feed Only:** Aggregate anonymized regional ADS-B v2 corridor statistics paired with live NOAA SWPC space-weather telemetry (`Kp`, GOES X-ray, `Dst`). Contains **zero** individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA advisories, or ATC guidance.
 
-- **Last Update (UTC):** `2026-12-23T13:26:58+00:00`
-- **Space-Weather Context:** `ELEVATED_SOLAR` (`Kp=2.0`, `X-ray=A/B`, `Dst=34.0 nT`)
+- **Last Update (UTC):** `2026-12-23T13:42:53+00:00`
+- **Space-Weather Context:** `QUIET` (`Kp=2.0`, `X-ray=A/B`, `Dst=21.0 nT`)
 - **Active Regional Alerts:** `0` / `10` corridors
 
 ## Live Corridor Status
