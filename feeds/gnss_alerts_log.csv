@@ -181,3 +181,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-24T07:43:23+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,STORM_IONOSPHERIC,4.33,57,12.3,false,false
 2026-12-24T08:14:04+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,STORM_IONOSPHERIC,4.67,52,9.6,true,true
 2026-12-24T10:01:21+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,STORM_IONOSPHERIC,3.33,50,8.0,false,false
+2026-12-24T10:47:24+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,4.0,69,11.6,false,false
