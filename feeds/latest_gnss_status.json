@@ -1,7 +1,7 @@
 {
   "feed": "gnss-est-1-feeds",
   "experimental_research_only": true,
-  "updated_utc": "2026-12-24T01:20:03+00:00",
+  "updated_utc": "2026-12-24T01:35:24+00:00",
   "disclaimer": "Experimental scientific & aviation-integrity monitoring feed using aggregate anonymized ADS-B v2 corridor statistics paired with NOAA space-weather telemetry. Contains ZERO individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA navigation advisories, or ATC guidance.",
   "space_weather_context": {
     "regime": "QUIET",
@@ -21,7 +21,7 @@
       "center_lon": 20.5,
       "radius_nm": 250,
       "operational_status": "LOW_TRAFFIC",
-      "airborne_v2_tracks": 1,
+      "airborne_v2_tracks": 2,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -34,7 +34,7 @@
       "center_lon": 25.5,
       "radius_nm": 250,
       "operational_status": "LOW_TRAFFIC",
-      "airborne_v2_tracks": 1,
+      "airborne_v2_tracks": 0,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -46,11 +46,11 @@
       "center_lat": 44.2,
       "center_lon": 28.6,
       "radius_nm": 250,
-      "operational_status": "ELEVATED_WATCH",
-      "airborne_v2_tracks": 35,
-      "degraded_integrity_pct": 5.7,
+      "operational_status": "REGIONAL_GNSS_JAMMING",
+      "airborne_v2_tracks": 28,
+      "degraded_integrity_pct": 10.7,
       "altitude_divergence_flagged": false,
-      "stealth_high_nic_divergence_flagged": true
+      "stealth_high_nic_divergence_flagged": false
     },
     {
       "corridor_id": "east_med_levant",
@@ -59,9 +59,9 @@
       "center_lat": 34.5,
       "center_lon": 34.0,
       "radius_nm": 250,
-      "operational_status": "REGIONAL_GNSS_JAMMING",
-      "airborne_v2_tracks": 32,
-      "degraded_integrity_pct": 9.4,
+      "operational_status": "NOMINAL",
+      "airborne_v2_tracks": 35,
+      "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -73,8 +73,8 @@
       "center_lon": 54.5,
       "radius_nm": 250,
       "operational_status": "REGIONAL_GNSS_JAMMING",
-      "airborne_v2_tracks": 82,
-      "degraded_integrity_pct": 20.7,
+      "airborne_v2_tracks": 88,
+      "degraded_integrity_pct": 13.6,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -86,7 +86,7 @@
       "center_lon": 119.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 59,
+      "airborne_v2_tracks": 60,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -99,7 +99,7 @@
       "center_lon": -21.0,
       "radius_nm": 250,
       "operational_status": "LOW_TRAFFIC",
-      "airborne_v2_tracks": 1,
+      "airborne_v2_tracks": 0,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -112,7 +112,7 @@
       "center_lon": -149.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 11,
+      "airborne_v2_tracks": 14,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -125,7 +125,7 @@
       "center_lon": 9.0,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 21,
+      "airborne_v2_tracks": 22,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -138,7 +138,7 @@
       "center_lon": -86.5,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 267,
+      "airborne_v2_tracks": 277,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
