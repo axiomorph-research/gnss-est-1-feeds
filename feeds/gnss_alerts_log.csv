@@ -178,3 +178,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-24T05:40:40+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,STORM_IONOSPHERIC,5.67,15,20.0,false,false
 2026-12-24T05:56:04+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,STORM_IONOSPHERIC,5.67,14,21.4,false,false
 2026-12-24T05:56:04+00:00,finland_karelia,SOLAR_IONOSPHERIC_IMPACT,STORM_IONOSPHERIC,5.67,25,12.0,false,false
+2026-12-24T07:43:23+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,STORM_IONOSPHERIC,4.33,57,12.3,false,false
