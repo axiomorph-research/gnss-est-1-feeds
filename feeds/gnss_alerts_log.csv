@@ -212,3 +212,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-25T05:05:29+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,QUIET,2.0,33,12.1,false,false
 2026-12-25T05:20:48+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,QUIET,2.0,22,18.2,false,false
 2026-12-25T05:20:48+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,2.0,12,25.0,false,false
+2026-12-25T05:51:27+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,ELEVATED_SOLAR,2.33,43,27.9,true,true
