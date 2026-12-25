@@ -1,7 +1,7 @@
 {
   "feed": "gnss-est-1-feeds",
   "experimental_research_only": true,
-  "updated_utc": "2026-12-25T11:28:49+00:00",
+  "updated_utc": "2026-12-25T11:44:08+00:00",
   "disclaimer": "Experimental scientific & aviation-integrity monitoring feed using aggregate anonymized ADS-B v2 corridor statistics paired with NOAA space-weather telemetry. Contains ZERO individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA navigation advisories, or ATC guidance.",
   "space_weather_context": {
     "regime": "ELEVATED_SOLAR",
@@ -20,9 +20,9 @@
       "center_lat": 54.7,
       "center_lon": 20.5,
       "radius_nm": 250,
-      "operational_status": "REGIONAL_GNSS_JAMMING",
-      "airborne_v2_tracks": 60,
-      "degraded_integrity_pct": 8.3,
+      "operational_status": "ELEVATED_WATCH",
+      "airborne_v2_tracks": 63,
+      "degraded_integrity_pct": 3.2,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -34,8 +34,8 @@
       "center_lon": 25.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 17,
-      "degraded_integrity_pct": 0.0,
+      "airborne_v2_tracks": 26,
+      "degraded_integrity_pct": 3.9,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -47,8 +47,8 @@
       "center_lon": 28.6,
       "radius_nm": 250,
       "operational_status": "ELEVATED_WATCH",
-      "airborne_v2_tracks": 129,
-      "degraded_integrity_pct": 5.4,
+      "airborne_v2_tracks": 119,
+      "degraded_integrity_pct": 5.9,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -72,11 +72,11 @@
       "center_lat": 26.2,
       "center_lon": 54.5,
       "radius_nm": 250,
-      "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 95,
-      "degraded_integrity_pct": 0.0,
-      "altitude_divergence_flagged": false,
-      "stealth_high_nic_divergence_flagged": false
+      "operational_status": "REGIONAL_JAMMING_AND_SPOOFING",
+      "airborne_v2_tracks": 32,
+      "degraded_integrity_pct": 25.0,
+      "altitude_divergence_flagged": true,
+      "stealth_high_nic_divergence_flagged": true
     },
     {
       "corridor_id": "taiwan_strait",
@@ -99,7 +99,7 @@
       "center_lon": -21.0,
       "radius_nm": 250,
       "operational_status": "LOW_TRAFFIC",
-      "airborne_v2_tracks": 5,
+      "airborne_v2_tracks": 4,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -112,8 +112,8 @@
       "center_lon": -149.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 18,
-      "degraded_integrity_pct": 5.6,
+      "airborne_v2_tracks": 12,
+      "degraded_integrity_pct": 8.3,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -125,8 +125,8 @@
       "center_lon": 9.0,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 232,
-      "degraded_integrity_pct": 0.0,
+      "airborne_v2_tracks": 234,
+      "degraded_integrity_pct": 0.4,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
