@@ -336,3 +336,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-27T10:05:48+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.67,54,13.0,false,false
 2026-12-27T10:05:48+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,0.67,26,23.1,true,true
 2026-12-27T10:21:08+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,0.67,29,13.8,true,true
+2026-12-27T10:36:30+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,0.67,32,12.5,true,true
