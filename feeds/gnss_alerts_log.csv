@@ -296,3 +296,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-27T04:12:42+00:00,central_europe_ctrl,REGIONAL_GNSS_JAMMING,QUIET,0.33,40,17.5,false,false
 2026-12-27T04:28:05+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.33,66,13.6,true,false
 2026-12-27T04:28:05+00:00,central_europe_ctrl,REGIONAL_GNSS_JAMMING,QUIET,0.33,49,14.3,false,false
+2026-12-27T04:43:24+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.33,57,10.5,false,false
