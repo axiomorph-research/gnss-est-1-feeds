@@ -2,24 +2,24 @@
 
 > **Experimental Scientific Feed Only:** Aggregate anonymized regional ADS-B v2 corridor statistics paired with live NOAA SWPC space-weather telemetry (`Kp`, GOES X-ray, `Dst`). Contains **zero** individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA advisories, or ATC guidance.
 
-- **Last Update (UTC):** `2026-12-27T11:22:29+00:00`
-- **Space-Weather Context:** `QUIET` (`Kp=1.0`, `X-ray=C2.0`, `Dst=-15.0 nT`)
+- **Last Update (UTC):** `2026-12-27T11:37:48+00:00`
+- **Space-Weather Context:** `QUIET` (`Kp=1.0`, `X-ray=C1.3`, `Dst=-17.0 nT`)
 - **Active Regional Alerts:** `0` / `10` corridors
 
 ## Live Corridor Status
 
 | Corridor | Role | Status | Airborne v2 | Degraded Integrity | Baro–Geom Alt Divergence | Stealth High-NIC Flag |
 |---|---|---|---:|---:|:---:|:---:|
-| **Baltic / Kaliningrad Corridor** | `MONITOR` | **`ELEVATED_WATCH`** | 74 | 5.4% | no | no |
-| **Gulf of Finland / Baltic-East** | `MONITOR` | **`NOMINAL`** | 37 | 2.7% | no | no |
-| **Western Black Sea / Romania** | `MONITOR` | **`ELEVATED_WATCH`** | 121 | 6.6% | no | no |
-| **Eastern Med / Cyprus / Levant** | `MONITOR` | **`NOMINAL`** | 52 | 0.0% | no | no |
-| **Persian Gulf / Strait of Hormuz** | `MONITOR` | **`ELEVATED_WATCH`** | 73 | 4.1% | no | no |
-| **Taiwan Strait / East China Sea** | `MONITOR` | **`NOMINAL`** | 56 | 0.0% | no | no |
-| **Iceland / Sub-Auroral Control** | `AURORAL_CONTROL` | **`LOW_TRAFFIC`** | 6 | 0.0% | no | no |
-| **Alaska / Auroral Oval Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 24 | 0.0% | no | no |
-| **Central Europe Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 337 | 0.9% | no | no |
-| **US Midwest Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 109 | 0.0% | no | no |
+| **Baltic / Kaliningrad Corridor** | `MONITOR` | **`NOMINAL`** | 72 | 0.0% | no | no |
+| **Gulf of Finland / Baltic-East** | `MONITOR` | **`NOMINAL`** | 33 | 3.0% | no | no |
+| **Western Black Sea / Romania** | `MONITOR` | **`ELEVATED_WATCH`** | 117 | 6.8% | no | no |
+| **Eastern Med / Cyprus / Levant** | `MONITOR` | **`NOMINAL`** | 61 | 0.0% | no | no |
+| **Persian Gulf / Strait of Hormuz** | `MONITOR` | **`NOMINAL`** | 87 | 1.1% | no | no |
+| **Taiwan Strait / East China Sea** | `MONITOR` | **`NOMINAL`** | 66 | 0.0% | no | no |
+| **Iceland / Sub-Auroral Control** | `AURORAL_CONTROL` | **`LOW_TRAFFIC`** | 3 | 0.0% | no | no |
+| **Alaska / Auroral Oval Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 16 | 0.0% | no | no |
+| **Central Europe Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 343 | 1.5% | no | no |
+| **US Midwest Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 125 | 0.0% | no | no |
 
 ## What Makes `GNSS-EST-1` Different
 - **15-Minute Cadence:** Continuous regional updates rather than 24-hour daily aggregates.
