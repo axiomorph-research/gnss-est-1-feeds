@@ -299,3 +299,5 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-27T04:43:24+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.33,57,10.5,false,false
 2026-12-27T04:58:44+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.33,44,18.2,false,false
 2026-12-27T04:58:44+00:00,central_europe_ctrl,REGIONAL_GNSS_JAMMING,QUIET,0.33,66,12.1,false,false
+2026-12-27T05:14:05+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,QUIET,0.67,19,15.8,false,false
+2026-12-27T05:14:05+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,0.67,41,9.8,false,false
