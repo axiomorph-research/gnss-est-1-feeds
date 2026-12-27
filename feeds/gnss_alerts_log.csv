@@ -312,3 +312,6 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-27T07:17:14+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,1.33,16,18.8,false,false
 2026-12-27T07:47:52+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,1.33,37,13.5,false,false
 2026-12-27T07:47:52+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,QUIET,1.33,56,12.5,false,false
+2026-12-27T08:03:13+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,QUIET,1.33,46,8.7,false,false
+2026-12-27T08:03:13+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,1.33,42,11.9,false,false
+2026-12-27T08:03:13+00:00,persian_gulf,REGIONAL_GNSS_SPOOFING,QUIET,1.33,15,6.7,true,true
