@@ -407,3 +407,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-28T09:48:53+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,QUIET,0.33,58,8.6,false,false
 2026-12-28T10:04:13+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,QUIET,1.0,38,23.7,true,true
 2026-12-28T10:34:54+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,QUIET,1.33,122,8.2,false,false
+2026-12-28T11:36:13+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,QUIET,1.33,56,10.7,false,false
