@@ -465,3 +465,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-30T00:10:20+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,4.0,33,9.1,false,false
 2026-12-30T00:56:23+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.33,19,15.8,false,true
 2026-12-30T01:57:57+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,4.33,18,33.3,false,false
+2026-12-30T02:13:17+00:00,black_sea_west,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,4.33,38,18.4,false,false
