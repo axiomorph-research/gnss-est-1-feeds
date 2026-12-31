@@ -531,3 +531,5 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2026-12-31T05:46:29+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.33,22,36.4,false,false
 2026-12-31T08:04:30+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,2.0,27,18.5,false,true
 2026-12-31T11:23:46+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,4.0,29,10.3,false,false
+2026-12-31T11:39:06+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.33,70,8.6,true,false
+2026-12-31T11:39:06+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.33,25,12.0,false,false
