@@ -575,3 +575,6 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2027-01-01T05:43:18+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,2.33,32,37.5,false,false
 2027-01-01T05:58:37+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,2.67,13,23.1,false,false
 2027-01-01T05:58:37+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,2.67,16,68.8,false,false
+2027-01-01T06:13:56+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.0,19,15.8,false,false
+2027-01-01T06:13:56+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.0,17,35.3,false,false
+2027-01-01T06:13:56+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.0,12,41.7,false,false
