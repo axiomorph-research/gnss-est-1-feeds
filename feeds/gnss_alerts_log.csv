@@ -640,3 +640,6 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2027-01-02T04:24:59+00:00,black_sea_west,REGIONAL_GNSS_SPOOFING,ELEVATED_SOLAR,1.0,59,11.9,true,false
 2027-01-02T04:24:59+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,1.0,10,30.0,false,false
 2027-01-02T04:24:59+00:00,central_europe_ctrl,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,1.0,36,22.2,false,false
+2027-01-02T04:40:18+00:00,black_sea_west,REGIONAL_GNSS_SPOOFING,QUIET,1.33,62,8.1,true,false
+2027-01-02T04:40:18+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,QUIET,1.33,15,20.0,false,false
+2027-01-02T04:40:18+00:00,central_europe_ctrl,REGIONAL_GNSS_JAMMING,QUIET,1.33,48,16.7,false,false
