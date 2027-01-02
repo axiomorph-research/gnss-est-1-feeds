@@ -2,24 +2,24 @@
 
 > **Experimental Scientific Feed Only:** Aggregate anonymized regional ADS-B v2 corridor statistics paired with live NOAA SWPC space-weather telemetry (`Kp`, GOES X-ray, `Dst`). Contains **zero** individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA advisories, or ATC guidance.
 
-- **Last Update (UTC):** `2027-01-02T08:50:41+00:00`
-- **Space-Weather Context:** `QUIET` (`Kp=2.33`, `X-ray=C1.1`, `Dst=-19.0 nT`)
-- **Active Regional Alerts:** `1` / `10` corridors
+- **Last Update (UTC):** `2027-01-02T09:06:00+00:00`
+- **Space-Weather Context:** `QUIET` (`Kp=2.0`, `X-ray=C1.6`, `Dst=-19.0 nT`)
+- **Active Regional Alerts:** `2` / `10` corridors
 
 ## Live Corridor Status
 
 | Corridor | Role | Status | Airborne v2 | Degraded Integrity | Baro–Geom Alt Divergence | Stealth High-NIC Flag |
 |---|---|---|---:|---:|:---:|:---:|
-| **Baltic / Kaliningrad Corridor** | `MONITOR` | **`NOMINAL`** | 46 | 0.0% | no | no |
-| **Gulf of Finland / Baltic-East** | `MONITOR` | **`NOMINAL`** | 24 | 4.2% | no | no |
-| **Western Black Sea / Romania** | `MONITOR` | **`ELEVATED_WATCH`** | 80 | 7.5% | no | no |
-| **Eastern Med / Cyprus / Levant** | `MONITOR` | **`LOW_TRAFFIC`** | 7 | 0.0% | no | no |
-| **Persian Gulf / Strait of Hormuz** | `MONITOR` | **`REGIONAL_GNSS_JAMMING`** | 8 | 100.0% | no | no |
-| **Taiwan Strait / East China Sea** | `MONITOR` | **`NOMINAL`** | 42 | 0.0% | no | no |
-| **Iceland / Sub-Auroral Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 11 | 0.0% | no | no |
-| **Alaska / Auroral Oval Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 20 | 0.0% | no | no |
-| **Central Europe Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 274 | 0.4% | no | no |
-| **US Midwest Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 28 | 0.0% | no | no |
+| **Baltic / Kaliningrad Corridor** | `MONITOR` | **`NOMINAL`** | 44 | 0.0% | no | no |
+| **Gulf of Finland / Baltic-East** | `MONITOR` | **`NOMINAL`** | 27 | 0.0% | no | no |
+| **Western Black Sea / Romania** | `MONITOR` | **`ELEVATED_WATCH`** | 80 | 6.2% | no | no |
+| **Eastern Med / Cyprus / Levant** | `MONITOR` | **`REGIONAL_GNSS_SPOOFING`** | 10 | 20.0% | YES | YES |
+| **Persian Gulf / Strait of Hormuz** | `MONITOR` | **`REGIONAL_GNSS_JAMMING`** | 10 | 70.0% | no | no |
+| **Taiwan Strait / East China Sea** | `MONITOR` | **`NOMINAL`** | 61 | 0.0% | no | no |
+| **Iceland / Sub-Auroral Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 10 | 0.0% | no | no |
+| **Alaska / Auroral Oval Control** | `AURORAL_CONTROL` | **`NOMINAL`** | 17 | 0.0% | no | no |
+| **Central Europe Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 291 | 0.3% | no | no |
+| **US Midwest Baseline Control** | `QUIET_CONTROL` | **`NOMINAL`** | 31 | 0.0% | no | no |
 
 ## Machine-Readable Feeds & Weekly Digest
 - **Live Corridor JSON:** [`feeds/latest_gnss_status.json`](feeds/latest_gnss_status.json)
