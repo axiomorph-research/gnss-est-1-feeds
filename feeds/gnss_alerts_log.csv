@@ -692,3 +692,5 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2027-01-02T11:39:22+00:00,baltic_kaliningrad,REGIONAL_GNSS_JAMMING,QUIET,1.67,66,12.1,false,false
 2027-01-02T11:39:22+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,1.67,28,10.7,false,false
 2027-01-02T11:39:22+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,1.67,14,21.4,true,true
+2027-01-02T11:54:41+00:00,finland_karelia,REGIONAL_GNSS_JAMMING,QUIET,1.67,36,8.3,false,false
+2027-01-02T11:54:41+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,1.67,19,26.3,true,false

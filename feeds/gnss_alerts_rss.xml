@@ -4,7 +4,21 @@
     <title>GNSS-EST-1 Space-Weather-Conditioned GNSS Interference Feed</title>
     <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
     <description>Experimental zero-PII regional ADS-B v2 GNSS jamming &amp; spoofing alerts paired with NOAA space weather.</description>
-    <lastBuildDate>2027-01-02T11:39:22+00:00</lastBuildDate>
+    <lastBuildDate>2027-01-02T11:54:41+00:00</lastBuildDate>
+    <item>
+      <title>[REGIONAL_JAMMING_AND_SPOOFING] east_med_levant (26.3% degraded, 19 tracks)</title>
+      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
+      <guid isPermaLink="false">gnss-est-1:2027-01-02T11:54:41+00:00:east_med_levant:REGIONAL_JAMMING_AND_SPOOFING</guid>
+      <pubDate>2027-01-02T11:54:41+00:00</pubDate>
+      <description>Corridor east_med_levant flagged REGIONAL_JAMMING_AND_SPOOFING at 2027-01-02T11:54:41+00:00: 26.3% degraded integrity across 19 airborne v2 tracks. Space weather: QUIET (Kp=1.67). Altitude divergence=true, Stealth high-NIC flag=false.</description>
+    </item>
+    <item>
+      <title>[REGIONAL_GNSS_JAMMING] finland_karelia (8.3% degraded, 36 tracks)</title>
+      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
+      <guid isPermaLink="false">gnss-est-1:2027-01-02T11:54:41+00:00:finland_karelia:REGIONAL_GNSS_JAMMING</guid>
+      <pubDate>2027-01-02T11:54:41+00:00</pubDate>
+      <description>Corridor finland_karelia flagged REGIONAL_GNSS_JAMMING at 2027-01-02T11:54:41+00:00: 8.3% degraded integrity across 36 airborne v2 tracks. Space weather: QUIET (Kp=1.67). Altitude divergence=false, Stealth high-NIC flag=false.</description>
+    </item>
     <item>
       <title>[REGIONAL_JAMMING_AND_SPOOFING] east_med_levant (21.4% degraded, 14 tracks)</title>
       <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">gnss-est-1:2027-01-02T07:44:09+00:00:east_med_levant:REGIONAL_JAMMING_AND_SPOOFING</guid>
       <pubDate>2027-01-02T07:44:09+00:00</pubDate>
       <description>Corridor east_med_levant flagged REGIONAL_JAMMING_AND_SPOOFING at 2027-01-02T07:44:09+00:00: 15.6% degraded integrity across 32 airborne v2 tracks. Space weather: QUIET (Kp=2.0). Altitude divergence=true, Stealth high-NIC flag=true.</description>
-    </item>
-    <item>
-      <title>[REGIONAL_JAMMING_AND_SPOOFING] east_med_levant (36.4% degraded, 11 tracks)</title>
-      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
-      <guid isPermaLink="false">gnss-est-1:2027-01-02T07:28:49+00:00:east_med_levant:REGIONAL_JAMMING_AND_SPOOFING</guid>
-      <pubDate>2027-01-02T07:28:49+00:00</pubDate>
-      <description>Corridor east_med_levant flagged REGIONAL_JAMMING_AND_SPOOFING at 2027-01-02T07:28:49+00:00: 36.4% degraded integrity across 11 airborne v2 tracks. Space weather: QUIET (Kp=2.0). Altitude divergence=true, Stealth high-NIC flag=true.</description>
-    </item>
-    <item>
-      <title>[REGIONAL_JAMMING_AND_SPOOFING] east_med_levant (35.7% degraded, 14 tracks)</title>
-      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
-      <guid isPermaLink="false">gnss-est-1:2027-01-02T07:13:30+00:00:east_med_levant:REGIONAL_JAMMING_AND_SPOOFING</guid>
-      <pubDate>2027-01-02T07:13:30+00:00</pubDate>
-      <description>Corridor east_med_levant flagged REGIONAL_JAMMING_AND_SPOOFING at 2027-01-02T07:13:30+00:00: 35.7% degraded integrity across 14 airborne v2 tracks. Space weather: QUIET (Kp=2.0). Altitude divergence=true, Stealth high-NIC flag=true.</description>
     </item>
   </channel>
 </rss>
