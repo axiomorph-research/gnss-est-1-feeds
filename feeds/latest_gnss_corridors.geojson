@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "gnss-est-1-corridors",
-  "updated_utc": "2027-01-02T09:06:00+00:00",
+  "updated_utc": "2027-01-02T09:21:20+00:00",
   "experimental_research_only": true,
   "features": [
     {
@@ -154,13 +154,13 @@
         "center_lon": 20.5,
         "radius_nm": 250.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 44,
+        "airborne_v2_tracks": 52,
         "degraded_integrity_pct": 0.0,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -313,13 +313,13 @@
         "center_lon": 25.5,
         "radius_nm": 250.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 27,
-        "degraded_integrity_pct": 0.0,
+        "airborne_v2_tracks": 26,
+        "degraded_integrity_pct": 3.9,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -471,14 +471,14 @@
         "center_lat": 44.2,
         "center_lon": 28.6,
         "radius_nm": 250.0,
-        "operational_status": "ELEVATED_WATCH",
-        "airborne_v2_tracks": 80,
-        "degraded_integrity_pct": 6.2,
+        "operational_status": "NOMINAL",
+        "airborne_v2_tracks": 90,
+        "degraded_integrity_pct": 1.1,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -630,14 +630,14 @@
         "center_lat": 34.5,
         "center_lon": 34.0,
         "radius_nm": 250.0,
-        "operational_status": "REGIONAL_GNSS_SPOOFING",
-        "airborne_v2_tracks": 10,
-        "degraded_integrity_pct": 20.0,
-        "altitude_divergence_flagged": true,
-        "stealth_high_nic_divergence_flagged": true,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "operational_status": "REGIONAL_GNSS_JAMMING",
+        "airborne_v2_tracks": 12,
+        "degraded_integrity_pct": 33.3,
+        "altitude_divergence_flagged": false,
+        "stealth_high_nic_divergence_flagged": false,
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -790,13 +790,13 @@
         "center_lon": 54.5,
         "radius_nm": 250.0,
         "operational_status": "REGIONAL_GNSS_JAMMING",
-        "airborne_v2_tracks": 10,
-        "degraded_integrity_pct": 70.0,
+        "airborne_v2_tracks": 15,
+        "degraded_integrity_pct": 46.7,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -949,13 +949,13 @@
         "center_lon": 119.5,
         "radius_nm": 250.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 61,
+        "airborne_v2_tracks": 53,
         "degraded_integrity_pct": 0.0,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -1108,13 +1108,13 @@
         "center_lon": -21.0,
         "radius_nm": 250.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 10,
+        "airborne_v2_tracks": 9,
         "degraded_integrity_pct": 0.0,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -1267,13 +1267,13 @@
         "center_lon": -149.5,
         "radius_nm": 250.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 17,
+        "airborne_v2_tracks": 9,
         "degraded_integrity_pct": 0.0,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -1426,13 +1426,13 @@
         "center_lon": 9.0,
         "radius_nm": 200.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 291,
+        "airborne_v2_tracks": 311,
         "degraded_integrity_pct": 0.3,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     },
     {
@@ -1585,13 +1585,13 @@
         "center_lon": -86.5,
         "radius_nm": 200.0,
         "operational_status": "NOMINAL",
-        "airborne_v2_tracks": 31,
+        "airborne_v2_tracks": 43,
         "degraded_integrity_pct": 0.0,
         "altitude_divergence_flagged": false,
         "stealth_high_nic_divergence_flagged": false,
-        "updated_utc": "2027-01-02T09:06:00+00:00",
+        "updated_utc": "2027-01-02T09:21:20+00:00",
         "solar_regime": "QUIET",
-        "kp_index": 2.0
+        "kp_index": 0.0
       }
     }
   ]

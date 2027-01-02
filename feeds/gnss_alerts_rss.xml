@@ -4,7 +4,21 @@
     <title>GNSS-EST-1 Space-Weather-Conditioned GNSS Interference Feed</title>
     <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
     <description>Experimental zero-PII regional ADS-B v2 GNSS jamming &amp; spoofing alerts paired with NOAA space weather.</description>
-    <lastBuildDate>2027-01-02T09:06:00+00:00</lastBuildDate>
+    <lastBuildDate>2027-01-02T09:21:20+00:00</lastBuildDate>
+    <item>
+      <title>[REGIONAL_GNSS_JAMMING] persian_gulf (46.7% degraded, 15 tracks)</title>
+      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
+      <guid isPermaLink="false">gnss-est-1:2027-01-02T09:21:20+00:00:persian_gulf:REGIONAL_GNSS_JAMMING</guid>
+      <pubDate>2027-01-02T09:21:20+00:00</pubDate>
+      <description>Corridor persian_gulf flagged REGIONAL_GNSS_JAMMING at 2027-01-02T09:21:20+00:00: 46.7% degraded integrity across 15 airborne v2 tracks. Space weather: QUIET (Kp=0.0). Altitude divergence=false, Stealth high-NIC flag=false.</description>
+    </item>
+    <item>
+      <title>[REGIONAL_GNSS_JAMMING] east_med_levant (33.3% degraded, 12 tracks)</title>
+      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
+      <guid isPermaLink="false">gnss-est-1:2027-01-02T09:21:20+00:00:east_med_levant:REGIONAL_GNSS_JAMMING</guid>
+      <pubDate>2027-01-02T09:21:20+00:00</pubDate>
+      <description>Corridor east_med_levant flagged REGIONAL_GNSS_JAMMING at 2027-01-02T09:21:20+00:00: 33.3% degraded integrity across 12 airborne v2 tracks. Space weather: QUIET (Kp=0.0). Altitude divergence=false, Stealth high-NIC flag=false.</description>
+    </item>
     <item>
       <title>[REGIONAL_GNSS_JAMMING] persian_gulf (70.0% degraded, 10 tracks)</title>
       <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
@@ -200,20 +214,6 @@
       <guid isPermaLink="false">gnss-est-1:2027-01-02T04:55:36+00:00:black_sea_west:REGIONAL_GNSS_SPOOFING</guid>
       <pubDate>2027-01-02T04:55:36+00:00</pubDate>
       <description>Corridor black_sea_west flagged REGIONAL_GNSS_SPOOFING at 2027-01-02T04:55:36+00:00: 10.0% degraded integrity across 60 airborne v2 tracks. Space weather: QUIET (Kp=1.33). Altitude divergence=true, Stealth high-NIC flag=false.</description>
-    </item>
-    <item>
-      <title>[REGIONAL_GNSS_JAMMING] baltic_kaliningrad (12.5% degraded, 24 tracks)</title>
-      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
-      <guid isPermaLink="false">gnss-est-1:2027-01-02T04:55:36+00:00:baltic_kaliningrad:REGIONAL_GNSS_JAMMING</guid>
-      <pubDate>2027-01-02T04:55:36+00:00</pubDate>
-      <description>Corridor baltic_kaliningrad flagged REGIONAL_GNSS_JAMMING at 2027-01-02T04:55:36+00:00: 12.5% degraded integrity across 24 airborne v2 tracks. Space weather: QUIET (Kp=1.33). Altitude divergence=false, Stealth high-NIC flag=false.</description>
-    </item>
-    <item>
-      <title>[REGIONAL_GNSS_JAMMING] central_europe_ctrl (16.7% degraded, 48 tracks)</title>
-      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
-      <guid isPermaLink="false">gnss-est-1:2027-01-02T04:40:18+00:00:central_europe_ctrl:REGIONAL_GNSS_JAMMING</guid>
-      <pubDate>2027-01-02T04:40:18+00:00</pubDate>
-      <description>Corridor central_europe_ctrl flagged REGIONAL_GNSS_JAMMING at 2027-01-02T04:40:18+00:00: 16.7% degraded integrity across 48 airborne v2 tracks. Space weather: QUIET (Kp=1.33). Altitude divergence=false, Stealth high-NIC flag=false.</description>
     </item>
   </channel>
 </rss>
