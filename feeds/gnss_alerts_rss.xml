@@ -4,7 +4,7 @@
     <title>GNSS-EST-1 Space-Weather-Conditioned GNSS Interference Feed</title>
     <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
     <description>Experimental zero-PII regional ADS-B v2 GNSS jamming &amp; spoofing alerts paired with NOAA space weather.</description>
-    <lastBuildDate>2027-01-02T13:12:30+00:00</lastBuildDate>
+    <lastBuildDate>2027-01-02T13:28:24+00:00</lastBuildDate>
     <item>
       <title>[REGIONAL_GNSS_JAMMING] persian_gulf (75.0% degraded, 8 tracks)</title>
       <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
