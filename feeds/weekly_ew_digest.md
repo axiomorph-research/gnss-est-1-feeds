@@ -1,12 +1,12 @@
 # `GNSS-EST-1` — Rolling 7-Day GNSS Interference & Spoofing Digest
 
-- **Generated (UTC):** `2027-01-02T09:51:59+00:00` | **Window:** Last `7` days
-- **Total Corridor Alert Polls:** `419` (`262` during QUIET space weather = `62.5%` non-solar attribution; `157` during elevated/storm space weather)
+- **Generated (UTC):** `2027-01-02T10:07:18+00:00` | **Window:** Last `7` days
+- **Total Corridor Alert Polls:** `420` (`263` during QUIET space weather = `62.6%` non-solar attribution; `157` during elevated/storm space weather)
 
 | Corridor | Alert Polls (7d) | Mean Degraded % | Peak Degraded % | Alt Divergence Polls | Stealth High-NIC Polls | Last Alert (UTC) |
 |---|---:|---:|---:|---:|---:|---|
 | `black_sea_west` | 144 | 15.1% | 33.3% | 15 | 2 | `2027-01-02T06:27:33+00:00` |
-| `persian_gulf` | 122 | 38.1% | 100.0% | 25 | 26 | `2027-01-02T09:51:59+00:00` |
+| `persian_gulf` | 123 | 38.5% | 100.0% | 25 | 26 | `2027-01-02T10:07:18+00:00` |
 | `baltic_kaliningrad` | 67 | 20.0% | 50.0% | 2 | 1 | `2027-01-02T06:42:53+00:00` |
 | `east_med_levant` | 35 | 30.8% | 60.0% | 15 | 14 | `2027-01-02T09:51:59+00:00` |
 | `finland_karelia` | 31 | 18.0% | 38.5% | 3 | 4 | `2027-01-02T04:09:41+00:00` |
