@@ -1,17 +1,17 @@
 {
   "feed": "gnss-est-1-feeds",
   "experimental_research_only": true,
-  "updated_utc": "2027-01-02T00:19:40+00:00",
+  "updated_utc": "2027-01-02T00:35:01+00:00",
   "disclaimer": "Experimental scientific & aviation-integrity monitoring feed using aggregate anonymized ADS-B v2 corridor statistics paired with NOAA space-weather telemetry. Contains ZERO individual aircraft identifiers (no ICAO hex, tail numbers, or callsigns). Never replaces official NOTAMs, FAA/EASA navigation advisories, or ATC guidance.",
   "space_weather_context": {
     "regime": "ELEVATED_SOLAR",
     "ionospheric_gnss_risk": "MODERATE",
-    "kp_index": 0.0,
-    "xray_class": "C2.1",
-    "dst_nt": -37.0
+    "kp_index": 2.33,
+    "xray_class": "C1.5",
+    "dst_nt": -40.0
   },
   "monitored_corridors_count": 10,
-  "active_alert_count": 2,
+  "active_alert_count": 1,
   "corridors": [
     {
       "corridor_id": "baltic_kaliningrad",
@@ -21,8 +21,8 @@
       "center_lon": 20.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 11,
-      "degraded_integrity_pct": 9.1,
+      "airborne_v2_tracks": 8,
+      "degraded_integrity_pct": 12.5,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -34,7 +34,7 @@
       "center_lon": 25.5,
       "radius_nm": 250,
       "operational_status": "LOW_TRAFFIC",
-      "airborne_v2_tracks": 1,
+      "airborne_v2_tracks": 0,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -47,7 +47,7 @@
       "center_lon": 28.6,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 25,
+      "airborne_v2_tracks": 30,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -59,9 +59,9 @@
       "center_lat": 34.5,
       "center_lon": 34.0,
       "radius_nm": 250,
-      "operational_status": "REGIONAL_GNSS_JAMMING",
+      "operational_status": "ELEVATED_WATCH",
       "airborne_v2_tracks": 11,
-      "degraded_integrity_pct": 36.4,
+      "degraded_integrity_pct": 18.2,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
     },
@@ -72,11 +72,11 @@
       "center_lat": 26.2,
       "center_lon": 54.5,
       "radius_nm": 250,
-      "operational_status": "REGIONAL_GNSS_JAMMING",
-      "airborne_v2_tracks": 59,
-      "degraded_integrity_pct": 13.6,
-      "altitude_divergence_flagged": false,
-      "stealth_high_nic_divergence_flagged": false
+      "operational_status": "REGIONAL_JAMMING_AND_SPOOFING",
+      "airborne_v2_tracks": 61,
+      "degraded_integrity_pct": 13.1,
+      "altitude_divergence_flagged": true,
+      "stealth_high_nic_divergence_flagged": true
     },
     {
       "corridor_id": "taiwan_strait",
@@ -86,7 +86,7 @@
       "center_lon": 119.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 47,
+      "airborne_v2_tracks": 46,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -112,7 +112,7 @@
       "center_lon": -149.5,
       "radius_nm": 250,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 21,
+      "airborne_v2_tracks": 20,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -125,7 +125,7 @@
       "center_lon": 9.0,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 27,
+      "airborne_v2_tracks": 24,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false
@@ -138,7 +138,7 @@
       "center_lon": -86.5,
       "radius_nm": 200,
       "operational_status": "NOMINAL",
-      "airborne_v2_tracks": 216,
+      "airborne_v2_tracks": 229,
       "degraded_integrity_pct": 0.0,
       "altitude_divergence_flagged": false,
       "stealth_high_nic_divergence_flagged": false

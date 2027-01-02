@@ -597,3 +597,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2027-01-02T00:04:20+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,3.33,55,9.1,false,false
 2027-01-02T00:19:40+00:00,east_med_levant,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,0.0,11,36.4,false,false
 2027-01-02T00:19:40+00:00,persian_gulf,REGIONAL_GNSS_JAMMING,ELEVATED_SOLAR,0.0,59,13.6,false,false
+2027-01-02T00:35:01+00:00,persian_gulf,REGIONAL_JAMMING_AND_SPOOFING,ELEVATED_SOLAR,2.33,61,13.1,true,true
