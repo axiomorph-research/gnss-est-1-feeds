@@ -1,6 +1,6 @@
 # `GNSS-EST-1` — Rolling 7-Day GNSS Interference & Spoofing Digest
 
-- **Generated (UTC):** `2027-01-02T13:28:24+00:00` | **Window:** Last `7` days
+- **Generated (UTC):** `2027-01-02T13:44:19+00:00` | **Window:** Last `7` days
 - **Total Corridor Alert Polls:** `428` (`271` during QUIET space weather = `63.3%` non-solar attribution; `157` during elevated/storm space weather)
 
 | Corridor | Alert Polls (7d) | Mean Degraded % | Peak Degraded % | Alt Divergence Polls | Stealth High-NIC Polls | Last Alert (UTC) |
