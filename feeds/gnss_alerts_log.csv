@@ -665,3 +665,4 @@ updated_utc,corridor_id,operational_status,solar_regime,kp_index,airborne_v2_tra
 2027-01-02T07:13:30+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,2.0,14,35.7,true,true
 2027-01-02T07:28:49+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,2.0,11,36.4,true,true
 2027-01-02T07:44:09+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,2.0,32,15.6,true,true
+2027-01-02T07:49:23+00:00,east_med_levant,REGIONAL_JAMMING_AND_SPOOFING,QUIET,2.0,36,19.4,true,true
