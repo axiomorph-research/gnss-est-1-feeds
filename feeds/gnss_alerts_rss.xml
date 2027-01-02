@@ -4,7 +4,14 @@
     <title>GNSS-EST-1 Space-Weather-Conditioned GNSS Interference Feed</title>
     <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
     <description>Experimental zero-PII regional ADS-B v2 GNSS jamming &amp; spoofing alerts paired with NOAA space weather.</description>
-    <lastBuildDate>2027-01-02T08:35:21+00:00</lastBuildDate>
+    <lastBuildDate>2027-01-02T08:50:41+00:00</lastBuildDate>
+    <item>
+      <title>[REGIONAL_GNSS_JAMMING] persian_gulf (100.0% degraded, 8 tracks)</title>
+      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
+      <guid isPermaLink="false">gnss-est-1:2027-01-02T08:50:41+00:00:persian_gulf:REGIONAL_GNSS_JAMMING</guid>
+      <pubDate>2027-01-02T08:50:41+00:00</pubDate>
+      <description>Corridor persian_gulf flagged REGIONAL_GNSS_JAMMING at 2027-01-02T08:50:41+00:00: 100.0% degraded integrity across 8 airborne v2 tracks. Space weather: QUIET (Kp=2.33). Altitude divergence=false, Stealth high-NIC flag=false.</description>
+    </item>
     <item>
       <title>[REGIONAL_JAMMING_AND_SPOOFING] east_med_levant (33.3% degraded, 18 tracks)</title>
       <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
@@ -207,13 +214,6 @@
       <guid isPermaLink="false">gnss-est-1:2027-01-02T04:40:18+00:00:black_sea_west:REGIONAL_GNSS_SPOOFING</guid>
       <pubDate>2027-01-02T04:40:18+00:00</pubDate>
       <description>Corridor black_sea_west flagged REGIONAL_GNSS_SPOOFING at 2027-01-02T04:40:18+00:00: 8.1% degraded integrity across 62 airborne v2 tracks. Space weather: QUIET (Kp=1.33). Altitude divergence=true, Stealth high-NIC flag=false.</description>
-    </item>
-    <item>
-      <title>[REGIONAL_GNSS_JAMMING] central_europe_ctrl (22.2% degraded, 36 tracks)</title>
-      <link>https://github.com/axiomorph-research/gnss-est-1-feeds</link>
-      <guid isPermaLink="false">gnss-est-1:2027-01-02T04:24:59+00:00:central_europe_ctrl:REGIONAL_GNSS_JAMMING</guid>
-      <pubDate>2027-01-02T04:24:59+00:00</pubDate>
-      <description>Corridor central_europe_ctrl flagged REGIONAL_GNSS_JAMMING at 2027-01-02T04:24:59+00:00: 22.2% degraded integrity across 36 airborne v2 tracks. Space weather: ELEVATED_SOLAR (Kp=1.0). Altitude divergence=false, Stealth high-NIC flag=false.</description>
     </item>
   </channel>
 </rss>
